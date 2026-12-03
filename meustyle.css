@@ -226,11 +226,19 @@ p {
 #hero {
   min-height: auto;
   display: flex;
+  flex-direction: row;            /* texto e foto lado a lado */
+  justify-content: space-between; /* texto à esquerda, foto à direita */
+  align-items: flex-end;          /* base da foto = base do botão */
+  gap: 2rem;
+  padding-top: 9rem;
+  padding-bottom: 1rem;
+}
+
+.hero-texto {
+  display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: flex-start;
   gap: 1.3rem;
-  padding-top: 9rem;
   padding-bottom: 2.5rem;
 }
 
@@ -263,6 +271,16 @@ p {
 
 #hero p {
   font-size: 0.9rem;
+}
+
+.fotocontainer {
+  flex-shrink: 0;
+}
+
+.fotocontainer img {
+  display: block;
+  height: 400px;   /* ajuste aqui para aumentar ou diminuir a foto */
+  width: auto;
 }
 
 /* =========================================================
